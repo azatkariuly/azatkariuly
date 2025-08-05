@@ -1,18 +1,15 @@
-## Hi there 👋
+<h3 align="center">👋 Hi there, I'm Azat Azamat</h3>
 
+<p align="center">
+  <a href="https://www.azatkariuly.com">Website</a> •
+  <a href="https://linkedin.com/in/azatkariuly">LinkedIn</a> •
+  <a href="https://scholar.google.com/citations?user=vvrwfuIAAAAJ&hl=en&oi=ao">Google Scholar</a>
+</p>
 
-**azatkariuly/azatkariuly** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+My journey across cultures has shaped me into a versatile professional. I enjoy tackling complex problems, building innovative solutions, and continuously expanding my knowledge.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+---
 
-
-![Snake animation](https://github.com/thepiyushmalhotra/thepiyushmalhotra/blob/output/github-contribution-grid-snake.svg)
+- 📫 Reach me on [email](mailto:azat.kariuly@gmail.com)
